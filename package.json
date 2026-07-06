@@ -1,0 +1,16 @@
+{
+  "name": "create-vs-rtf-prompting",
+  "version": "1.0.0",
+  "description": "An interactive, animated presentation comparing the CREATE and RTF AI prompting frameworks.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "keywords": ["prompt-engineering", "ai", "education", "presentation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

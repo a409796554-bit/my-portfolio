@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CREATE vs RTF — A Guide to AI Prompting Frameworks</title>
+<meta name="description" content="An interactive, animated walkthrough comparing the CREATE and RTF prompt engineering frameworks for working with AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="dark">
+
+<div id="particle-field" aria-hidden="true"></div>
+
+<!-- ============ LANDING ============ -->
+<section id="landing">
+  <div class="landing-inner">
+    <div class="landing-orbit" aria-hidden="true">
+      <div class="orbit-ring"></div>
+      <div class="orbit-ring two"></div>
+      <div class="orbit-core"></div>
+      <div class="orbit-dot"></div>
+    </div>
+    <p class="landing-tag">PROMPT ENGINEERING · INTERACTIVE GUIDE</p>
+    <h1 class="landing-title">Two frameworks. <span class="grad">One better conversation<br>with AI.</span></h1>
+    <p class="landing-sub">CREATE and RTF are two ways to structure a prompt — one built for depth, one built for speed. Meet Pixel, your guide, and see exactly how each one works, letter by letter.</p>
+    <div class="landing-actions">
+      <button class="btn" id="start-btn">Start Presentation</button>
+      <button class="btn btn-ghost" id="theme-toggle-landing">Toggle Light Mode</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DECK ============ -->
+<section id="deck" class="hidden">
+  <header class="deck-topbar">
+    <div class="deck-brand"><span class="dot"></span> CREATE vs RTF</div>
+    <div class="deck-controls-top">
+      <button class="icon-btn" id="theme-toggle" title="Toggle dark / light mode" aria-label="Toggle theme">◐</button>
+      <button class="icon-btn" id="home-btn" title="Back to home" aria-label="Back to home">⌂</button>
+    </div>
+  </header>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+
+  <main class="stage" id="stage" aria-live="polite">
+    <!-- slides are injected here by app.js -->
+  </main>
+
+  <footer class="deck-footer">
+    <div id="character-dock">
+      <div class="speech-bubble" id="speech-bubble"></div>
+      <div class="mascot walk" id="mascot-root">
+        <!-- Pixel the mascot: simple geometric robot, animated via CSS classes -->
+        <svg viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg">
+          <g class="m-body">
+            <!-- antenna -->
+            <line x1="60" y1="8" x2="60" y2="22" stroke="#00E5C7" stroke-width="3"/>
+            <circle cx="60" cy="6" r="5" fill="#FF3D9A"/>
+            <!-- head -->
+            <rect x="30" y="22" width="60" height="46" rx="16" fill="#7C5CFF"/>
+            <circle cx="47" cy="45" r="6" fill="#0B0E1A"/>
+            <circle cx="73" cy="45" r="6" fill="#0B0E1A"/>
+            <path class="m-mouth" d="M45,58 Q60,66 75,58" stroke="#00E5C7" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- torso -->
+            <rect x="35" y="68" width="50" height="52" rx="14" fill="#141A2E" stroke="#00E5C7" stroke-width="2"/>
+            <circle cx="60" cy="94" r="10" fill="#FF3D9A" opacity="0.85"/>
+            <!-- left arm -->
+            <rect class="m-arm-left" x="18" y="74" width="14" height="34" rx="7" fill="#7C5CFF"/>
+            <!-- right arm (waves / points) -->
+            <rect class="m-arm-right" x="88" y="74" width="14" height="34" rx="7" fill="#7C5CFF"/>
+            <!-- legs -->
+            <rect x="40" y="120" width="14" height="26" rx="6" fill="#1B2340"/>
+            <rect x="66" y="120" width="14" height="26" rx="6" fill="#1B2340"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="nav-cluster">
+      <button class="nav-btn" id="prev-btn" aria-label="Previous slide">‹ Prev</button>
+      <span class="slide-counter" id="slide-counter">1 / 6</span>
+      <button class="nav-btn" id="next-btn" aria-label="Next slide">Next ›</button>
+      <button class="nav-btn autoplay-btn" id="autoplay-btn" aria-label="Toggle autoplay">▶ Auto</button>
+    </div>
+  </footer>
+</section>
+
+<script src="js/animation.js"></script>
+<script src="js/character.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
